@@ -7,7 +7,7 @@ namespace YourProject;
 use DiManifest\AbstractDependencyInjection;
 use YourProject\HelloWorld\HelloWorldDiDefinitions;
 
-class DependencyInjectionManifest extends AbstractDependencyInjection
+class YourProjectDiDefinitions extends AbstractDependencyInjection
 {
     public static function getDependencies(): array
     {
