@@ -32,8 +32,7 @@
         "zuzsso/di-manifest": "v2.0.0"
     },
     "require-dev": {
-        "phpunit/phpunit": "^8.2.3",
-        "phpmd/phpmd": "@stable"
+        "phpunit/phpunit": "^11.5"
     },
     "repositories": [
         {
